@@ -13,12 +13,17 @@
 <body>
 <h1>SectionLive</h1>
 <p>Abschnitts-Registry für das Garmin-Connect-IQ-Data-Field <b>SectionLive</b>. Das Datenfeld lädt
-<code>segments.json</code> periodisch (Cache 12 h) und zeigt auf der Uhr Zeit, Fortschritt und Delta zur Zielzeit.</p>
+<code>segmente/index.json</code> und danach die einzelnen Dateien <code>segmente/&lt;id&gt;.json</code>
+(Cache 30 min) und zeigt auf der Uhr Zeit, Fortschritt und Delta zur Zielzeit.</p>
 <ul>
-  <li><a href="bookmarklet.html"><b>Segment merken</b> – Lesezeichen anlegen</a> (Lesezeichen in die Leiste ziehen, auf der Strava-Segmentseite klicken)</li>
-  <li><a href="segments.json">segments.json</a> – Abschnitte: Name, Sport, Start-/Zielpunkt, Peilung, Zielzeit (CR/KOM), PR, vereinfachter Track</li>
+  <li><a href="bookmarklet.html"><b>Segment merken / entfernen</b> – Lesezeichen anlegen</a> (Lesezeichen in die Leiste ziehen, auf der Strava-Segmentseite klicken)</li>
+  <li><a href="segmente/index.json">segmente/index.json</a> – Liste der Segment-IDs (verwaiste Einträge sind unkritisch, die Uhr überspringt fehlende Dateien)</li>
 </ul>
-<p>Die Datei wird über ein Lesezeichen auf der Strava-Segmentseite befüllt (Bookmarklet). Es ist keine offizielle
+<p>Jedes Segment liegt als eigene Datei <code>segmente/&lt;id&gt;.json</code> im Ordner
+<a href="https://github.com/schwaxi/sectionlive/tree/main/segmente">segmente/</a>: Name, Sport, Start-/Zielpunkt, Peilung,
+Zielzeit (CR/KOM), PR, vereinfachter Track. Entfernen: Lesezeichen auf der Segmentseite (<code>weg</code>) oder in GitHub
+die Datei löschen.</p>
+<p>Befüllt wird der Ordner über ein Lesezeichen auf der Strava-Segmentseite (Bookmarklet). Es ist keine offizielle
 Strava-Schnittstelle und keine Strava-App; die Daten stammen aus der öffentlich sichtbaren Segmentseite.</p>
 </body>
 </html>
